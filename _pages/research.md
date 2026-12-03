@@ -10,7 +10,7 @@ permalink: /research/
 
 #### **1. AI-derived digital phenotypes for precision livestock farming**
 
-- Tang Z, Wang J, De Castro A, Zhang Y, Primo VB, Montevecchio Bernardino AB, Morota G, Wang X, Chebel RC, and **Yu H**. (2026). [Can 3D point cloud data improve automated body condition score prediction in dairy cattle?](https://doi.org/10.48550/arXiv.2601.22522){:target="_blank"} _arXiv_. doi: 10.48550/arXiv.2601.22522.
+- Tang Z, Wang J, De Castro A, Zhang Y, Primo VB, Montevecchio Bernardino AB, Morota G, Wang X, Chebel RC, and **Yu H**. (2026). Can 3D point cloud data improve automated body condition score prediction in dairy cattle? _Journal of Dairy Science_. **In press.** [Preprint](https://doi.org/10.48550/arXiv.2601.22522){:target="_blank"}.
 
 - Wang J, De Castro A, Zhang Y, Basolli Borsatto L, Guo Y, Primo VB, Montevecchio Bernardino AB, Morota G, Chebel RC, and **Yu H**. (2026). [Evaluating transfer learning strategies for improving dairy cattle body weight prediction in a small farm using depth-image and point-cloud data.](https://www.journalofdairyscience.org/article/S0022-0302%2826%2903306-0/fulltext){:target="_blank"} _Journal of Dairy Science_. doi: 10.3168/jds.2026-28238.
 

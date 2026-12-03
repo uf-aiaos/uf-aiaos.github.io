@@ -16,6 +16,20 @@ permalink: /labphotos/
 </button>
 <div id="photos-2026" class="collapse in photo-year-content">
 
+#### Angelo received the Katherine Harms Graduate Publication Award. November 20.
+{: #angelo-harms-award-2026-11-20 }
+* From left: Dr. Antonio Faciola, Angelo De Castro, and Dr. Haipeng Yu.
+<figure markdown="0">
+<img src="{{ site.url }}{{ site.baseurl }}/images/labpics/angelo-harms-award-2026.webp" loading="lazy" width="80%" alt="Dr. Antonio Faciola, Angelo De Castro holding his Katherine Harms Graduate Publication Award, and Dr. Haipeng Yu">
+</figure>
+
+#### Jin Wang's next chapter at CaseGuard. October.
+{: #jin-caseguard-2026-10 }
+* Jin Wang, the AIAOS Lab's first PhD graduate, at CaseGuard in Arlington, Virginia, where she joined as a Machine Learning Engineer in October.
+<figure markdown="0">
+<img src="{{ site.url }}{{ site.baseurl }}/images/labpics/jin-caseguard-2026.webp" loading="lazy" width="80%" alt="Jin Wang standing beside the CaseGuard sign at her new workplace" >
+</figure>
+
 #### Fiona and Angelo won Second Place in Gator Tank at the 2026 12th UF/IFAS Animal Sciences Symposium. October 5.
 {: #gator-tank-2026-10-05 }
 * Fiona and Angelo presenting their project and celebrating their Second Place award with Dr. Yu.

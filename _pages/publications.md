@@ -13,13 +13,13 @@ See the complete publication list on [Google Scholar](https://scholar.google.com
 
 ## Preprints
 
-- Tang Z, Wang J, De Castro A, Zhang Y, Primo VB, Montevecchio Bernardino AB, Morota G, Wang X, Chebel RC, and **Yu H**. (2026). [Can 3D point cloud data improve automated body condition score prediction in dairy cattle?](https://doi.org/10.48550/arXiv.2601.22522){:target="_blank"} _arXiv_. doi: 10.48550/arXiv.2601.22522.
-
 - Watson MT, Feldmann M, **Yu H**, and Cheng H. (2025). [End-to-end genomic prediction: Direct prediction of images and text from genome-wide molecular markers.](https://doi.org/10.1101/2025.11.03.686395){:target="_blank"} _bioRxiv_. doi: 10.1101/2025.11.03.686395.
 
 ## Peer-reviewed journal articles
 
 ### 2026
+
+- Tang Z, Wang J, De Castro A, Zhang Y, Primo VB, Montevecchio Bernardino AB, Morota G, Wang X, Chebel RC, and **Yu H**. (2026). Can 3D point cloud data improve automated body condition score prediction in dairy cattle? _Journal of Dairy Science_. **In press.** [Preprint](https://doi.org/10.48550/arXiv.2601.22522){:target="_blank"}.
 
 - Wang J, De Castro A, Zhang Y, Basolli Borsatto L, Guo Y, Primo VB, Montevecchio Bernardino AB, Morota G, Chebel RC, and **Yu H**. (2026). [Evaluating transfer learning strategies for improving dairy cattle body weight prediction in a small farm using depth-image and point-cloud data.](https://www.journalofdairyscience.org/article/S0022-0302%2826%2903306-0/fulltext){:target="_blank"} _Journal of Dairy Science_. doi: 10.3168/jds.2026-28238.
 
