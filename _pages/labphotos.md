@@ -16,6 +16,14 @@ permalink: /labphotos/
 </button>
 <div id="photos-2026" class="collapse in photo-year-content">
 
+
+#### Departmental Christmas Party — December 2026
+{: #christmas-party-2026 }
+* Celebrating the end of the year at the Department of Animal Sciences Christmas party. From left to right: Fiona, Haipeng, and Angelo.
+<figure markdown="0">
+<img src="{{ site.url }}{{ site.baseurl }}/images/labpics/christmas-party-2026.jpg" width="80%" style="aspect-ratio: 3 / 2; object-fit: cover; object-position: center 42%;" alt="From left to right: Fiona, Haipeng, and Angelo at the departmental Christmas party">
+</figure>
+
 #### Angelo received the Katherine Harms Graduate Publication Award. November 20.
 {: #angelo-harms-award-2026-11-20 }
 * From left: Dr. Antonio Faciola, Angelo De Castro, and Dr. Haipeng Yu.
